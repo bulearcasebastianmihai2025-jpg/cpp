@@ -7,6 +7,6 @@ int main() {
     cin>> b ;
     p= a+b+a+b ;
         area= a*b ;
-    cout<< p <<endl ;
-        cout<< area ;
+    cout<< p <<" cm " <<endl ;
+        cout<< area <<" cmq " ;
 }
